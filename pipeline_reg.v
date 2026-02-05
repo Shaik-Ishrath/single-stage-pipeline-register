@@ -44,5 +44,6 @@ module pipeline_reg #(
             end
         end
     end
-
+assert property (@(posedge clk) in_valid && !in_ready |-> out_valid);
 endmodule
+
